@@ -1,0 +1,8 @@
+{
+  "name": "Caseus Pro",
+  "description": "Plataforma integral para maestros queseros por Doctor Quesero. Ciencia bioquímica, gestión y comunidad.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
